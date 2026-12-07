@@ -49,8 +49,6 @@ Comecei no design, na gráfica do meu irmão, e de lá fui para a criação de s
   <img alt="Gráfico de contribuições em estilo Galaga" src="https://raw.githubusercontent.com/uwjota/uwjota/pacman-output/galaga-contribution-graph.svg?game=galaga">
 </picture>
 
-<img width="100%" src="https://raw.githubusercontent.com/uwjota/uwjota/activity-graph-output/activity-graph.svg" alt="Gráfico de atividade no GitHub" />
-
 ## Contato
 
 <a href="https://www.linkedin.com/in/uwjota/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
