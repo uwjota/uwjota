@@ -1,79 +1,59 @@
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=soft&height=100&section=header&reversal=false&text=%F0%9F%92%BB%20UWJOTA%20-%20Desenvolvedor%20Full%20Stack&fontSize=45&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=undefined"  />
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:0A0F1C,100:2B3A7A&text=Jo%C3%A3o%20Ribeiro&fontSize=48&fontColor=E8ECF4&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack%20%C2%B7%20IA%2C%20Automa%C3%A7%C3%A3o%20e%20Dados&descSize=18&descAlignY=58&animation=fadeIn" alt="João Ribeiro - Desenvolvedor Full Stack" />
 </div>
 
-###
+## Sobre mim
 
+Comecei no design, na gráfica do meu irmão, e de lá fui para a criação de sites. Desde 2020 trabalho como freelancer e hoje atendo uma pequena carteira de clientes.
 
-<picture data-importer="pacman">
+- 🌐 Mais de **100 sites** entregues, entre institucionais, landing pages e páginas de captura
+- ⚙️ Sistemas web sob medida e plataformas SaaS com gateway de pagamento
+- 🤖 Começando a criar **agentes de IA** para automatizar processos e atendimento, com **n8n, Claude, Python e WhatsApp**
+- 📈 Bagagem em marketing digital: SEO, tráfego pago e métricas no Google Analytics 4
+- 💼 Aberto a oportunidades **CLT** em desenvolvimento, IA, automação e dados, e a projetos freelance
+
+## Tecnologias
+
+**Linguagens e front-end**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,c,html,css,react,nextjs,tailwind,bootstrap&perline=10" alt="TypeScript, JavaScript, Python, C, HTML, CSS, React, Next.js, Tailwind CSS, Bootstrap" />
+
+**Back-end, dados e ferramentas**
+
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,git,linux,wordpress,figma&perline=10" alt="Node.js, PostgreSQL, Git, Linux, WordPress, Figma" />
+
+**IA e automação**
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  <img src="https://img.shields.io/badge/Google%20Analytics%204-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics 4" />
+</p>
+
+## Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**Mansão Maromba**](https://github.com/uwjota/mansao-maromba) | Landing page imersiva que apresenta a linha de produtos com navegação guiada pelo scroll e transições entre sabores | Next.js · TypeScript |
+| [**jota**](https://github.com/uwjota/jota) | Meu site pessoal, moderno e responsivo | Next.js 15 · TypeScript · Tailwind CSS |
+| [**Projeto Cardápio**](https://github.com/uwjota/Projeto-cardapio) | Sistema de pedidos com carrinho salvo no LocalStorage que envia o pedido direto para o WhatsApp | JavaScript · Tailwind CSS |
+| [**Pontal Delivery**](https://github.com/uwjota/Pontal-delivery) | Interface principal de um sistema de delivery, com busca que leva o usuário ao cardápio certo *(em desenvolvimento)* | JavaScript · CSS |
+| [**Mini banco de dados (CRUD)**](https://github.com/uwjota/Minibancodedados-CRUD) | Gerenciamento de usuários em linha de comando: adicionar, listar, editar e remover | C |
+
+## Atividade
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uwjota/uwjota/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uwjota/uwjota/pacman-output/galaga-contribution-graph.svg?game=galaga">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/uwjota/uwjota/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <img alt="Gráfico de contribuições em estilo Galaga" src="https://raw.githubusercontent.com/uwjota/uwjota/pacman-output/galaga-contribution-graph.svg?game=galaga">
 </picture>
 
-###
+<img width="100%" src="https://raw.githubusercontent.com/uwjota/uwjota/activity-graph-output/activity-graph.svg" alt="Gráfico de atividade no GitHub" />
 
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=soft&height=60&section=header&reversal=false&text=Habilidades:&fontSize=30&fontColor=FFFFFF&fontAlign=17&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=undefined"  />
-</div>
+## Contato
 
-###
+<a href="https://www.linkedin.com/in/uwjota/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:uwjota@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
-<div data-importer="techs" align="left">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="60" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="60" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="60" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="60" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="60" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=wordpress" height="60" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="60" alt="figma logo"  />
-</div>
-
-###
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=soft&height=60&section=header&reversal=false&text=Contato:&fontSize=30&fontColor=FFFFFF&fontAlign=14&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=undefined"  />
-</div>
-
-###
-
-<div data-importer="socials" align="left">
-  <a href="mailto:uwjota@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/joao-marcelo-venancio-ribeiro/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=soft&height=60&section=header&reversal=false&text=Estat%C3%ADsticas:&fontSize=30&fontColor=FFFFFF&fontAlign=17&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=undefined"  />
-</div>
-
-###
-
-<div data-importer="stats" align="left">
-  <img src="https://raw.githubusercontent.com/uwjota/uwjota/activity-graph-output/activity-graph.svg?radius=16&theme=high-contrast&area=true&order=5&hide_border=true&hide_title=true" height="300" alt="activity-graph graph"  />
-</div>
-
-###
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2B3A7A,100:0A0F1C" alt="" />
